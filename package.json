@@ -29,7 +29,9 @@
     "./constants.js": null
   },
   "files": [
-    "dist"
+    "dist",
+    "docs",
+    "!docs/images"
   ],
   "scripts": {
     "build": "./scripts/build.sh",

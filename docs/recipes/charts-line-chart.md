@@ -107,10 +107,10 @@ rendered charts below.
 <table>
 <tr>
 <td>
-<img alt="line chart rendered by the above code in light mode" src="../images/visuals-line-chart-demo-light.png">
+<img alt="line chart rendered by the above code in light mode" src="https://raw.githubusercontent.com/guardian/interactive-style-library/main/docs/images/visuals-line-chart-demo-light.png">
 </td>
 <td>
-<img alt="line chart rendered by the above code in dark mode" src="../images/visuals-line-chart-demo-dark.png">
+<img alt="line chart rendered by the above code in dark mode" src="https://raw.githubusercontent.com/guardian/interactive-style-library/main/docs/images/visuals-line-chart-demo-dark.png">
 </td>
 </tr>
 </table>
