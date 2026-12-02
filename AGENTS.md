@@ -85,5 +85,5 @@ with live class toggling.
 ## npm package exports
 
 The `exports` map in `package.json` maps subpaths like
-`interactive-style-library/components/*` and `.../visuals/colors` to files under
+`@guardian/interactive-style-library/components/*` and `.../visuals/colors` to files under
 `dist/`, which is the sole published artifact.

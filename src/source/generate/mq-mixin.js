@@ -16,7 +16,7 @@ export function generate() {
 
   scss +=
     `\n */` +
-    `\n\n@use "interactive-style-library/source/breakpoints.scss" as *;` +
+    `\n\n@use "@guardian/interactive-style-library/source/breakpoints.scss" as *;` +
     `\n\n@forward "sass-mq/mq" with (` +
     `\n  $breakpoints: $breakpoints` +
     `\n);`

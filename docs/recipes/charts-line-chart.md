@@ -16,7 +16,7 @@ rendered charts below.
     axisLabelMargin,
     axisTickHeight,
     plotMarginLeft,
-  } from "interactive-style-library/visuals/charts"
+  } from "@guardian/interactive-style-library/visuals/charts"
 
   const margin = { right: plotMarginRight.desktop, left: plotMarginLeft.desktop, top: 15, bottom: 20, y: 15 + 20 }
 

@@ -1,6 +1,5 @@
 {
-  "name": "interactive-style-library",
-  "author": "ed.gargan@guardian.co.uk",
+  "name": "@guardian/interactive-style-library",
   "version": "0.0.0",
   "type": "module",
   "exports": {

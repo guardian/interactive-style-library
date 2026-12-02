@@ -1,12 +1,12 @@
 # Files reference
 
-The following tables list every file exported by `interactive-style-library`.
+The following tables list every file exported by `@guardian/interactive-style-library`.
 
 The filenames in the Source and Visuals tables are what you pass to `source` and `visuals` in the
 [`interactiveStyleLibrary` Vite plugin](./USAGE.md).
 
-They can also be imported directly using the paths `interactive-style-library/source/*`,
-`interactive-style-library/visuals/*`, and `interactive-style-library/components/*`.
+They can also be imported directly using the paths `@guardian/interactive-style-library/source/*`,
+`@guardian/interactive-style-library/visuals/*`, and `@guardian/interactive-style-library/components/*`.
 
 ## Source
 

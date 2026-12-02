@@ -87,7 +87,7 @@ const validComponentFiles = new Set([
 ])
 
 /**
- * Vite plugin that wires `interactive-style-library` CSS and SCSS files into
+ * Vite plugin that wires `@guardian/interactive-style-library` CSS and SCSS files into
  * your build.
  *
  * SCSS files are made available globally via `additionalData` (so mixins and
@@ -220,21 +220,21 @@ function buildImports(
   for (const file of source) {
     if (file.endsWith(extension)) {
       lines.push(
-        `${directive} "interactive-style-library/source/${file}"${suffix("source", file)};`,
+        `${directive} "@guardian/interactive-style-library/source/${file}"${suffix("source", file)};`,
       )
     }
   }
   for (const file of visuals) {
     if (file.endsWith(extension)) {
       lines.push(
-        `${directive} "interactive-style-library/visuals/${file}"${suffix("visuals", file)};`,
+        `${directive} "@guardian/interactive-style-library/visuals/${file}"${suffix("visuals", file)};`,
       )
     }
   }
   for (const file of components) {
     if (file.endsWith(extension)) {
       lines.push(
-        `${directive} "interactive-style-library/components/${file}"${suffix("components", file)};`,
+        `${directive} "@guardian/interactive-style-library/components/${file}"${suffix("components", file)};`,
       )
     }
   }

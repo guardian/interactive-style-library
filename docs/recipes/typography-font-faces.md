@@ -57,16 +57,16 @@ Or import them directly:
 
 ```scss
 // A single family
-@use "interactive-style-library/source/font-faces/titlepiece.css";
+@use "@guardian/interactive-style-library/source/font-faces/titlepiece.css";
 
 // Everything, eg. for a standalone page with no host fonts
-@use "interactive-style-library/source/font-faces/all.css";
+@use "@guardian/interactive-style-library/source/font-faces/all.css";
 ```
 
 Plain CSS works too:
 
 ```css
-@import "interactive-style-library/source/font-faces/titlepiece.css";
+@import "@guardian/interactive-style-library/source/font-faces/titlepiece.css";
 ```
 
 ## Related

@@ -10,8 +10,8 @@
 <input type="email" id="email" class="src-text-input" />
 
 <style lang="scss">
-  @use "interactive-style-library/components/label.css" as *;
-  @use "interactive-style-library/components/text-input.css" as *;
+  @use "@guardian/interactive-style-library/components/label.css" as *;
+  @use "@guardian/interactive-style-library/components/text-input.css" as *;
 </style>
 ```
 

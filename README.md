@@ -19,7 +19,7 @@ In Vite projects, add the `interactiveStyleLibrary` plugin to your `vite.config.
 ones you'd like to use.
 
 ```js
-import { interactiveStyleLibrary } from "interactive-style-library/vite"
+import { interactiveStyleLibrary } from "@guardian/interactive-style-library/vite"
 
 export default {
   plugins: [
