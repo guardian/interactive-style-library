@@ -10,6 +10,10 @@ modules) that can be consumed without React or Emotion.
 
 The output is published as an npm package via the `dist/` directory.
 
+`dist/` in git is frozen at its last pre-npm state: never commit changes to it. After running a
+build, discard them with `git restore dist`. Releases are driven by Changesets: PRs that change
+what consumers get need a changeset (`npx changeset`).
+
 ## Repository structure
 
 ```

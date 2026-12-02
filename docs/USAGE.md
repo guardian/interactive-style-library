@@ -17,15 +17,19 @@ Install `@guardian/interactive-style-library` using your package manager of choi
 
 ```bash
 # npm
-npm install -D git@github.com:guardian/interactive-style-library.git
+npm install -D @guardian/interactive-style-library
 
 # pnpm
-pnpm i -D 'github:guardian/interactive-style-library'
+pnpm add -D @guardian/interactive-style-library
 ```
 
-The package isn't yet published to NPM, so it must be installed directly from GitHub. If these
-commands fail, check that you have [a valid SSH key added to your GitHub
-account](https://docs.github.com/en/enterprise-cloud@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). If that's not the problem, reach out to ed.gargan@guardian.co.uk for help.
+> [!WARNING]
+> Install from npm, not from GitHub. The `dist/` directory in the GitHub repository is frozen at
+> its last pre-npm state and is no longer updated, so installing from GitHub gives you out-of-date
+> files.
+
+If you previously installed the package from GitHub, replace that dependency with the npm one and
+update your imports to the `@guardian/interactive-style-library` scoped name.
 
 With the package installed, load the styles into your project as follows.
 

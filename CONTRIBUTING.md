@@ -21,21 +21,41 @@ Then run a full build to populate the `dist/` directory with all of the generate
 npm run build
 ```
 
-## Branching and "releasing"
+## Releasing
 
-This package isn't published to npm yet: consumers install it directly from GitHub, so whatever
-sits on `main` is effectively "released" to every project that depends on us.
+The package is published to npm as `@guardian/interactive-style-library`.
 
-To separate in-progress work from what consumers see, we use a two-branch workflow:
-- **`main`** — the release branch. Consumers pull from here. Keep it stable.
-- **`dev`** — the integration branch. Day-to-day work lands here. Consumers can try out in-progress changes
-by adding `#dev` to the `package.json`'s GitHub URL 
+Releases are created through [Changesets](https://github.com/changesets/changesets).
 
-When `dev` is in a good state and you're ready to cut a release, merge `dev` into `main`. That's the
-moment downstream projects will pick up the changes on their next install.
+If your PR changes what consumers get (generated files, the Vite plugin, docs shipped in the
+package, etc), add a changeset.
 
-There are no enforced rules around this (no required PRs, no protected branches) — just try to keep
-`main` in a shape you'd be happy for a consumer to install.
+```bash
+npx changeset
+```
+
+Choose the bump type and write a short summary for the changelog.
+
+- **major**: anything that will likely break projects when they install your new version
+- **minor**: new features (new files, new tokens, new behaviour, etc) that are backwards-compatible
+- **patch**: fixes and other trivial backwards-compatible changes
+
+Commit the generated file in `.changeset/` with your PR.
+
+When a PR containing a changeset is merged to `main`, a bot opens a "Version Packages" PR. Merging it bumps the
+version, updates `CHANGELOG.md` and publishes to npm.
+
+### `dist/` is frozen
+
+Before the package was published to the NPM registry, consumers installed it directly from GitHub.
+This required the package's built files (`dist/`) to be committed into the repo.
+
+These files are still here today, frozen at the last version of the library before it moved to the
+registry.
+
+> [!IMPORTANT]
+> Do not change or remove these files.
+> They are kept here so projects that still install directly from this GitHub repo don't break.
 
 ## How the project is organised
 
@@ -48,13 +68,14 @@ src/
   visuals/generate/      Generators for Visuals design tokens (colours, charts, parties)
   source/generate/       Generators for Source foundations (palette, typography, breakpoints)
 
-dist/                    Build output — this is what gets published
+dist/                    Build output — published to npm, but frozen in git (see
+[Releasing](#Releasing))
 scripts/                 Build scripts (you shouldn't normally need to touch these)
 ```
 
 See [src/visuals/generate/parties-js.js](./src/visuals/generate/parties-js.js) for a simple example.
 This script reads a YAML design tokens file, then generates a JS file
-([dist/visuals/parties.js](./dist/visuals/parties.js)).
+([dist/visuals/parties.js](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/parties.js)).
 
 See [src/source/generate/breakpoints.js](./src/source/generate/breakpoints.js) is another good
 starter example.
@@ -142,7 +163,7 @@ and run automatically once added.
 
 ### "All" files
 
-"all" files exist for Visuals and Source styles: [`dist/source/all.css`](./dist/source/all.css), [`dist/source/all.scss`](./dist/source/all.scss), [`dist/visuals/all.css`](./dist/visuals/all.css), [`dist/visuals/all.scss`](./dist/visuals/all.scss).
+"all" files exist for Visuals and Source styles: [`dist/source/all.css`](https://unpkg.com/@guardian/interactive-style-library/dist/source/all.css), [`dist/source/all.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/source/all.scss), [`dist/visuals/all.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/all.css), [`dist/visuals/all.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/all.scss).
 
 These files let consumers bring everything into their projects with a single import.
 
