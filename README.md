@@ -277,7 +277,7 @@ How this project works, briefly: the `src/` directory contains generator scripts
 ```bash
 npm run build           # Full clean build — generates everything into dist/
 npm run build-watch     # When running, changed generators are re-run automatically
-npm run components.dev  # Preview app — see components in the browser
+npm run dev             # Preview app — see components in the browser
 ```
 
 ## More information

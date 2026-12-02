@@ -36,7 +36,7 @@
   "scripts": {
     "build": "./scripts/build.sh",
     "build-watch": "node ./scripts/build-watch.js",
-    "components.dev": "vite -c src/components/preview/vite.config.js"
+    "dev": "vite -c src/components/preview/vite.config.js"
   },
   "license": "ISC",
   "devDependencies": {

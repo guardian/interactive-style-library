@@ -67,7 +67,7 @@ generators change.
 
 ## Preview app
 
-`npm run components.dev` starts a Vite + Svelte dev server serving
+`npm run dev` starts a Vite + Svelte dev server serving
 `src/components/preview/` with `publicDir` set to `dist/`, so generated CSS is
 referenced from the root (e.g. `/components/button.css`). The playground is a
 set of Svelte components under `preview/playground/` providing interactive demos

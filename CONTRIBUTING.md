@@ -82,7 +82,7 @@ reloading. It serves the built CSS from `dist/`, so make sure you've run a
 build (or have watch mode running) before starting it.
 
 ```bash
-npm run components.dev
+npm run dev
 ```
 
 This starts a Vite dev server — open the URL it prints to view and interact
@@ -118,7 +118,7 @@ etc.). These are generated from `@guardian/source`'s React components.
 3. Start watch mode (`npm run build-watch`), then edit the generator to get the
    output you're after. Watch mode will re-run it and update `dist/` each time
    you save.
-4. Check the output in the preview app (`npm run components.dev`).
+4. Check the output in the preview app (`npm run dev`).
 
 ### Adding a new generated file
 
