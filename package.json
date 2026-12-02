@@ -1,6 +1,25 @@
 {
   "name": "@guardian/interactive-style-library",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Plain CSS and SCSS styles and design tokens generated from the Guardian Source design system",
+  "keywords": [
+    "guardian",
+    "source",
+    "css",
+    "scss"
+  ],
+  "homepage": "https://github.com/guardian/interactive-style-library#readme",
+  "bugs": {
+    "url": "https://github.com/guardian/interactive-style-library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guardian/interactive-style-library"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "exports": {
     "./vite": {
@@ -37,8 +56,8 @@
     "build-watch": "node ./scripts/build-watch.js",
     "dev": "vite -c src/components/preview/vite.config.js"
   },
-  "license": "ISC",
   "devDependencies": {
+    "@changesets/cli": "^3.1.0",
     "@emotion/react": "^11.14.0",
     "@guardian/source": "^12.2.0",
     "@guardian/source-development-kitchen": "^24.0.1",
