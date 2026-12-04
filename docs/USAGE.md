@@ -13,19 +13,23 @@
 
 ## Installation
 
-Install `interactive-style-library` using your package manager of choice.
+Install `@guardian/interactive-style-library` using your package manager of choice.
 
 ```bash
 # npm
-npm install -D git@github.com:guardian/interactive-style-library.git
+npm install -D @guardian/interactive-style-library
 
 # pnpm
-pnpm i -D 'github:guardian/interactive-style-library'
+pnpm add -D @guardian/interactive-style-library
 ```
 
-The package isn't yet published to NPM, so it must be installed directly from GitHub. If these
-commands fail, check that you have [a valid SSH key added to your GitHub
-account](https://docs.github.com/en/enterprise-cloud@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). If that's not the problem, reach out to ed.gargan@guardian.co.uk for help.
+> [!WARNING]
+> Install from npm, not from GitHub. The `dist/` directory in the GitHub repository is frozen at
+> its last pre-npm state and is no longer updated, so installing from GitHub gives you out-of-date
+> files.
+
+If you previously installed the package from GitHub, replace that dependency with the npm one and
+update your imports to the `@guardian/interactive-style-library` scoped name.
 
 With the package installed, load the styles into your project as follows.
 
@@ -38,7 +42,7 @@ Add it to your `vite.config.js` and list the files you need from each category.
 
 ```js
 // vite.config.js
-import { interactiveStyleLibrary } from "interactive-style-library/vite"
+import { interactiveStyleLibrary } from "@guardian/interactive-style-library/vite"
 
 export default {
   plugins: [
@@ -75,27 +79,27 @@ If you're not using the Vite plugin, you can import the library's styles directl
 
 ```scss
 // main.scss
-@use "interactive-style-library/source/mq.scss" as *;
-@use "interactive-style-library/source/typography.scss" as *;
-@use "interactive-style-library/source/typography.css";
-@use "interactive-style-library/source/colors.css" as src-colors;
+@use "@guardian/interactive-style-library/source/mq.scss" as *;
+@use "@guardian/interactive-style-library/source/typography.scss" as *;
+@use "@guardian/interactive-style-library/source/typography.css";
+@use "@guardian/interactive-style-library/source/colors.css" as src-colors;
 
-@use "interactive-style-library/visuals/charts.scss" as *;
-@use "interactive-style-library/visuals/colors.css" as vis-colors;
+@use "@guardian/interactive-style-library/visuals/charts.scss" as *;
+@use "@guardian/interactive-style-library/visuals/colors.css" as vis-colors;
 
-@use "interactive-style-library/components/button.css" as *;
-@use "interactive-style-library/components/spinner.css" as *;
+@use "@guardian/interactive-style-library/components/button.css" as *;
+@use "@guardian/interactive-style-library/components/spinner.css" as *;
 ```
 
 Or use the `all.scss` barrel files to get all of the Source and Visuals styles at once.
 
 ```scss
-@use "interactive-style-library/source/all.scss" as *;
-@use "interactive-style-library/visuals/all.scss" as *;
+@use "@guardian/interactive-style-library/source/all.scss" as *;
+@use "@guardian/interactive-style-library/visuals/all.scss" as *;
 
 // Components are not included in the above "all" files - they must be imported individually.
-@use "interactive-style-library/components/button.css" as *;
-@use "interactive-style-library/components/spinner.css" as *;
+@use "@guardian/interactive-style-library/components/button.css" as *;
+@use "@guardian/interactive-style-library/components/spinner.css" as *;
 ```
 
 > [!WARNING]
@@ -108,8 +112,8 @@ Most design tokens are also available as JavaScript objects, useful when buildin
 with libraries like D3 or MapLibre.
 
 ```js
-import { uk } from "interactive-style-library/visuals/parties.js"
-import { palette } from "interactive-style-library/visuals/colors.js"
+import { uk } from "@guardian/interactive-style-library/visuals/parties.js"
+import { palette } from "@guardian/interactive-style-library/visuals/colors.js"
 
 const politicsScale = scaleLinear()
   .domain([-50, 50])
@@ -201,7 +205,7 @@ You can alternatively use the `purgeInteractiveStylesCss` plugin (see below) tha
 in cases where you're importing CSS and SCSS files directly.
 
 Purging works by scanning your compiled HTML, CSS, and JavaScript for references to
-`interactive-style-library` classes (`.src-*`, `.vis-*`) and CSS variables (`--src-*`, `--vis-*`),
+`@guardian/interactive-style-library` classes (`.src-*`, `.vis-*`) and CSS variables (`--src-*`, `--vis-*`),
 and strips any that aren't found. It only runs during production builds (`vite build`), not in dev
 mode.
 
@@ -260,7 +264,7 @@ If you're not using `interactiveStyleLibrary` but still want to purge unused sty
 `purgeInteractiveStylesCss` plugin is available as a separate export.
 
 ```js
-import { purgeInteractiveStylesCss } from "interactive-style-library/vite"
+import { purgeInteractiveStylesCss } from "@guardian/interactive-style-library/vite"
 
 export default {
   plugins: [

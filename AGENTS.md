@@ -10,6 +10,10 @@ modules) that can be consumed without React or Emotion.
 
 The output is published as an npm package via the `dist/` directory.
 
+`dist/` in git is frozen at its last pre-npm state: never commit changes to it. After running a
+build, discard them with `git restore dist`. Releases are driven by Changesets: PRs that change
+what consumers get need a changeset (`npx changeset`).
+
 ## Repository structure
 
 ```
@@ -67,7 +71,7 @@ generators change.
 
 ## Preview app
 
-`npm run components.dev` starts a Vite + Svelte dev server serving
+`npm run dev` starts a Vite + Svelte dev server serving
 `src/components/preview/` with `publicDir` set to `dist/`, so generated CSS is
 referenced from the root (e.g. `/components/button.css`). The playground is a
 set of Svelte components under `preview/playground/` providing interactive demos
@@ -85,5 +89,5 @@ with live class toggling.
 ## npm package exports
 
 The `exports` map in `package.json` maps subpaths like
-`interactive-style-library/components/*` and `.../visuals/colors` to files under
+`@guardian/interactive-style-library/components/*` and `.../visuals/colors` to files under
 `dist/`, which is the sole published artifact.

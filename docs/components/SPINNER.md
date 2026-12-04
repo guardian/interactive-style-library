@@ -8,7 +8,7 @@
 ></div>
 
 <style lang="scss">
-  @use "interactive-style-library/components/spinner.css" as *;
+  @use "@guardian/interactive-style-library/components/spinner.css" as *;
 </style>
 ```
 

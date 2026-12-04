@@ -4,7 +4,7 @@
 <button class="src-button">Click me</button>
 
 <style lang="scss">
-  @use "interactive-style-library/components/button.css" as *;
+  @use "@guardian/interactive-style-library/components/button.css" as *;
 </style>
 ```
 

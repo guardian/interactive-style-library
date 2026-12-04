@@ -5,8 +5,8 @@ fractions, and super/subscripts on the existing `.src-headline-*` classes.
 
 ```scss
 // main.scss
-@use "interactive-style-library/source/all" as *;
-@use "interactive-style-library/source/font-faces/headline-numeric.css";
+@use "@guardian/interactive-style-library/source/all" as *;
+@use "@guardian/interactive-style-library/source/font-faces/headline-numeric.css";
 ```
 
 This imports a CSS file with `@font-face` declarations that override the article page's

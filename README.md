@@ -6,11 +6,15 @@ Files are generated directly from [@guardian/source](https://github.com/guardian
 
 ## How to use
 
-First install the package directly from GitHub (in time we'll publish it to NPM under the `@guardian` scope).
+First install the package from npm.
 
 ```bash
-npm install -D git@github.com:guardian/interactive-style-library.git
+npm install -D @guardian/interactive-style-library
 ```
+
+> [!WARNING]
+> Install from npm, not from GitHub. The `dist/` directory in this repository is frozen at its last
+> pre-npm state and is no longer updated, so installing from GitHub gives you out-of-date files.
 
 The library is split into separate stylesheets – typography, colours, breakpoints, etc.
 – letting you pick only what you need.
@@ -19,7 +23,7 @@ In Vite projects, add the `interactiveStyleLibrary` plugin to your `vite.config.
 ones you'd like to use.
 
 ```js
-import { interactiveStyleLibrary } from "interactive-style-library/vite"
+import { interactiveStyleLibrary } from "@guardian/interactive-style-library/vite"
 
 export default {
   plugins: [
@@ -63,58 +67,58 @@ The library provides Source and Visuals styles, and CSS-only components, in a va
 <tr>
 <td>
 
-🎨 [`colors.css`](./dist/source/colors.css)
+🎨 [`colors.css`](https://unpkg.com/@guardian/interactive-style-library/dist/source/colors.css)
 
 </td>
 <td>
 
-🎨 [`palette.js`](./dist/source/palette.js)
+🎨 [`palette.js`](https://unpkg.com/@guardian/interactive-style-library/dist/source/palette.js)
 
 </td>
 <td>
 
-🖋️ [`typography.css`](./dist/source/typography.css)
-
-</td>
-</tr>
-<tr>
-<td>
-
-🖋️ [`typography.scss`](./dist/source/typography.scss)
-
-</td>
-<td>
-
-🖋️ [`font-faces/all.css`](./dist/source/font-faces/all.css) **\***
-
-</td>
-<td>
-
-📐 [`mq.scss`](./dist/source/mq.scss)
+🖋️ [`typography.css`](https://unpkg.com/@guardian/interactive-style-library/dist/source/typography.css)
 
 </td>
 </tr>
 <tr>
 <td>
 
-📐 [`breakpoints.scss`](./dist/source/breakpoints.scss)
+🖋️ [`typography.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/source/typography.scss)
 
 </td>
 <td>
 
-📐 [`breakpoints.js`](./dist/source/breakpoints.js)
+🖋️ [`font-faces/all.css`](https://unpkg.com/@guardian/interactive-style-library/dist/source/font-faces/all.css) **\***
 
 </td>
 <td>
 
-📚 [`all.css`](./dist/source/all.css)
+📐 [`mq.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/source/mq.scss)
 
 </td>
 </tr>
 <tr>
 <td>
 
-📚 [`all.scss`](./dist/source/all.scss)
+📐 [`breakpoints.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/source/breakpoints.scss)
+
+</td>
+<td>
+
+📐 [`breakpoints.js`](https://unpkg.com/@guardian/interactive-style-library/dist/source/breakpoints.js)
+
+</td>
+<td>
+
+📚 [`all.css`](https://unpkg.com/@guardian/interactive-style-library/dist/source/all.css)
+
+</td>
+</tr>
+<tr>
+<td>
+
+📚 [`all.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/source/all.scss)
 
 </td>
 </tr>
@@ -130,68 +134,68 @@ can versions with advanced numerical features: see [ALL-FILES.md](./docs/ALL-FIL
 <tr>
 <td>
 
-🎨 [`colors.css`](./dist/visuals/colors.css)
+🎨 [`colors.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/colors.css)
 
 </td>
 <td>
 
-🎨 [`colors-light.css`](./dist/visuals/colors-light.css)
+🎨 [`colors-light.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/colors-light.css)
 
 </td>
 <td>
 
-🎨 [`colors-dark.css`](./dist/visuals/colors-dark.css)
-
-</td>
-</tr>
-<tr>
-<td>
-
-🎨 [`colors.js`](./dist/visuals/colors.js)
-
-</td>
-<td>
-
-📊 [`charts.css`](./dist/visuals/charts.css)
-
-</td>
-<td>
-
-📊 [`charts.scss`](./dist/visuals/charts.scss)
+🎨 [`colors-dark.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/colors-dark.css)
 
 </td>
 </tr>
 <tr>
 <td>
 
-🗳️ [`parties.css`](./dist/visuals/parties.css)
+🎨 [`colors.js`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/colors.js)
 
 </td>
 <td>
 
-🗳️ [`parties-light.css`](./dist/visuals/parties-light.css)
+📊 [`charts.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/charts.css)
 
 </td>
 <td>
 
-🗳️ [`parties-dark.css`](./dist/visuals/parties-dark.css)
+📊 [`charts.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/charts.scss)
 
 </td>
 </tr>
 <tr>
 <td>
 
-🗳️ [`parties.js`](./dist/visuals/parties.js)
+🗳️ [`parties.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/parties.css)
 
 </td>
 <td>
 
-📚 [`all.css`](./dist/visuals/all.css)
+🗳️ [`parties-light.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/parties-light.css)
 
 </td>
 <td>
 
-📚 [`all.scss`](./dist/visuals/all.scss)
+🗳️ [`parties-dark.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/parties-dark.css)
+
+</td>
+</tr>
+<tr>
+<td>
+
+🗳️ [`parties.js`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/parties.js)
+
+</td>
+<td>
+
+📚 [`all.css`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/all.css)
+
+</td>
+<td>
+
+📚 [`all.scss`](https://unpkg.com/@guardian/interactive-style-library/dist/visuals/all.scss)
 
 </td>
 </tr>
@@ -205,46 +209,46 @@ CSS-only versions of Source's React components. See each component's individual 
 <tr>
 <td>
 
-🎨 [`button.css`](./dist/components/button.css)
+🎨 [`button.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/button.css)
 
 </td>
 <td>
 
-🎨 [`checkbox.css`](./dist/components/checkbox.css)
+🎨 [`checkbox.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/checkbox.css)
 
 </td>
 <td>
 
-🎨 [`icon.css`](./dist/components/icon.css)
-
-</td>
-</tr>
-<tr>
-<td>
-
-🎨 [`label.css`](./dist/components/label.css)
-
-</td>
-<td>
-
-🎨 [`select.css`](./dist/components/select.css)
-
-</td>
-<td>
-
-🎨 [`spinner.css`](./dist/components/spinner.css)
+🎨 [`icon.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/icon.css)
 
 </td>
 </tr>
 <tr>
 <td>
 
-🎨 [`text-input.css`](./dist/components/text-input.css)
+🎨 [`label.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/label.css)
 
 </td>
 <td>
 
-🎨 [`toggle.css`](./dist/components/toggle.css)
+🎨 [`select.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/select.css)
+
+</td>
+<td>
+
+🎨 [`spinner.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/spinner.css)
+
+</td>
+</tr>
+<tr>
+<td>
+
+🎨 [`text-input.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/text-input.css)
+
+</td>
+<td>
+
+🎨 [`toggle.css`](https://unpkg.com/@guardian/interactive-style-library/dist/components/toggle.css)
 
 </td>
 </tr>
@@ -277,7 +281,7 @@ How this project works, briefly: the `src/` directory contains generator scripts
 ```bash
 npm run build           # Full clean build — generates everything into dist/
 npm run build-watch     # When running, changed generators are re-run automatically
-npm run components.dev  # Preview app — see components in the browser
+npm run dev             # Preview app — see components in the browser
 ```
 
 ## More information

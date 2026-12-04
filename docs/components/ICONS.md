@@ -4,7 +4,7 @@
 <div class="src-icon--add-to-basket" style="width: 36px;"></div>
 
 <style lang="scss">
-  @use "interactive-style-library/components/icons.css" as *;
+  @use "@guardian/interactive-style-library/components/icons.css" as *;
 </style>
 ```
 
