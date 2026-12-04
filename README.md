@@ -4,6 +4,15 @@ Guardian design tokens and CSS-only components from Source and Visuals' design s
 
 Files are generated directly from [@guardian/source](https://github.com/guardian/csnx/tree/main/libs/%40guardian/source) and [Visuals](https://www.figma.com/design/lQ8KHxsb8xIJaMujuJV9dr/Colour-guide-2025?node-id=0-1&p=f&t=0ThLMx10HCgM8IMZ-0) design tokens.
 
+> [!NOTE]
+> This package was recently (Dec 2026) published to NPM as `@guardian/interactive-style-library`.
+>
+> If you used the style library before this time, you will have installed directly from GitHub, and
+> you'll see `github:guardian/interactive-style-library` in your package.json.
+>
+> This still works, but this install method will no longer receive updates. Please reinstall the
+> package with the command below.
+
 ## How to use
 
 First install the package from npm.
@@ -11,10 +20,6 @@ First install the package from npm.
 ```bash
 npm install -D @guardian/interactive-style-library
 ```
-
-> [!WARNING]
-> Install from npm, not from GitHub. The `dist/` directory in this repository is frozen at its last
-> pre-npm state and is no longer updated, so installing from GitHub gives you out-of-date files.
 
 The library is split into separate stylesheets – typography, colours, breakpoints, etc.
 – letting you pick only what you need.
@@ -124,7 +129,7 @@ The library provides Source and Visuals styles, and CSS-only components, in a va
 </tr>
 </table>
 
-_**\***`font-faces/all.css` includes `@font-face` declarations for the 
+_**\***`font-faces/all.css` includes `@font-face` declarations for the
 main Guardian fonts (titlepiece, headline, article, sans). Font faces can be included invidually, as
 can versions with advanced numerical features: see [ALL-FILES.md](./docs/ALL-FILES.md#source)._
 
@@ -297,7 +302,6 @@ Find more information and instructions in this project's documentation.
 </td>
 <td>
 Full usage instructions, how to import styles into your project (including Svelte and React)
-
 
 <tr>
 <td>

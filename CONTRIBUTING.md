@@ -45,17 +45,13 @@ Commit the generated file in `.changeset/` with your PR.
 When a PR containing a changeset is merged to `main`, a bot opens a "Version Packages" PR. Merging it bumps the
 version, updates `CHANGELOG.md` and publishes to npm.
 
-### `dist/` is frozen
-
-Before the package was published to the NPM registry, consumers installed it directly from GitHub.
-This required the package's built files (`dist/`) to be committed into the repo.
-
-These files are still here today, frozen at the last version of the library before it moved to the
-registry.
-
 > [!IMPORTANT]
-> Do not change or remove these files.
-> They are kept here so projects that still install directly from this GitHub repo don't break.
+> Before the package was published to the NPM registry as `@guardian/interactive-style-library`, consumers
+> installed it directly from GitHub.
+>
+> This required the package's built files (`dist/`) to be committed into the repo. These files are still here today, frozen at the last version of the library before it moved to the registry.
+>
+> **Do not change or remove these files.** They are kept here so projects that still install directly from this GitHub repo don't break.
 
 ## How the project is organised
 
