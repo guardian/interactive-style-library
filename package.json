@@ -69,7 +69,7 @@
     "esbuild": "^0.25.8",
     "hint": "^2.0.0",
     "jsdom": "^26.1.0",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.34",
     "postcss-combine-duplicated-selectors": "^10.0.3",
     "postcss-nested": "^7.0.2",
     "prettier": "^3.8.0",
