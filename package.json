@@ -1,6 +1,6 @@
 {
   "name": "@guardian/interactive-style-library",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Plain CSS, SCSS and JS styles and design tokens generated from the Guardian Source design system.",
   "keywords": [
     "guardian",
