@@ -60,7 +60,7 @@
     "@changesets/cli": "^3.1.0",
     "@emotion/react": "^11.14.0",
     "@guardian/source": "^12.2.0",
-    "@guardian/source-development-kitchen": "^24.0.1",
+    "@guardian/source-development-kitchen": "^30.0.0",
     "@prettier/sync": "^0.6.1",
     "@sveltejs/vite-plugin-svelte": "^6.2.4",
     "autoprefixer": "^10.4.21",
